@@ -7,4 +7,4 @@ Author: Robert Michael Holliday
 A standards-grade, beginner-friendly study manual for Artificial Intelligence and Machine Learning.
 
 ## License
-All Rights Reserved. Personal and educational use permitted. Commercial use requires explicit permission.
+Licensed under the [MIT License](LICENSE).
