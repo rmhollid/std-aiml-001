@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="288" viewBox="0 0 1200 288" role="img" aria-labelledby="title desc">
+  <title id="title">AI / ML Glossary</title>
+  <desc id="desc">std-aiml-001. Technical glossary and proof reference.</desc>
+  <!-- GitHub identification plate adapted from Aesthetic-001 v2.0.0 visual product 11b673804b3f2b5fa35d536b53e15d407822d1d477465a1387f69b42d6660b39. -->
+  <rect width="1200" height="288" fill="#111315"/>
+  <rect x="1" y="1" width="1198" height="286" fill="none" stroke="#2B3035" stroke-width="2"/>
+  <rect x="40" y="36" width="4" height="216" fill="#2B3035"/>
+  <g font-family="DejaVu Sans Mono, Consolas, monospace" fill="#D9DEE2">
+    <rect x="64" y="40" width="8" height="18" fill="#C48A32"/>
+    <text x="88" y="55" font-size="20" letter-spacing="2">std-aiml-001</text>
+    <text x="64" y="151" font-size="88" font-weight="700" letter-spacing="-2">AI / ML Glossary</text>
+    <text x="64" y="202" font-size="27">Technical glossary and proof reference</text>
+    <path d="M64 222H1136" stroke="#2B3035" stroke-width="2"/>
+    <text x="64" y="250" font-size="17" letter-spacing="1">REFERENCE</text>
+  </g>
+</svg>

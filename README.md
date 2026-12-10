@@ -1,3 +1,5 @@
+![AI / ML Glossary](.github/branding/aesthetic-banner.svg)
+
 # STD-AIML-GLOSSARY-001
 
 **AI/ML Technical Glossary and Proof Reference**  
